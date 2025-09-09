@@ -73,127 +73,127 @@ src/server/CMakeFiles/ChatServer.dir/ChatServer.cpp.o: src/server/CMakeFiles/Cha
 src/server/CMakeFiles/ChatServer.dir/ChatServer.cpp.o: ../src/server/ChatServer.cpp
 src/server/CMakeFiles/ChatServer.dir/ChatServer.cpp.o: src/server/CMakeFiles/ChatServer.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/czw/czw_chat/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object src/server/CMakeFiles/ChatServer.dir/ChatServer.cpp.o"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/ChatServer.cpp.o -MF CMakeFiles/ChatServer.dir/ChatServer.cpp.o.d -o CMakeFiles/ChatServer.dir/ChatServer.cpp.o -c /root/czw/czw_chat/src/server/ChatServer.cpp
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/ChatServer.cpp.o -MF CMakeFiles/ChatServer.dir/ChatServer.cpp.o.d -o CMakeFiles/ChatServer.dir/ChatServer.cpp.o -c /root/czw/czw_chat/src/server/ChatServer.cpp
 
 src/server/CMakeFiles/ChatServer.dir/ChatServer.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ChatServer.dir/ChatServer.cpp.i"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/ChatServer.cpp > CMakeFiles/ChatServer.dir/ChatServer.cpp.i
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/ChatServer.cpp > CMakeFiles/ChatServer.dir/ChatServer.cpp.i
 
 src/server/CMakeFiles/ChatServer.dir/ChatServer.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ChatServer.dir/ChatServer.cpp.s"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/ChatServer.cpp -o CMakeFiles/ChatServer.dir/ChatServer.cpp.s
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/ChatServer.cpp -o CMakeFiles/ChatServer.dir/ChatServer.cpp.s
 
 src/server/CMakeFiles/ChatServer.dir/ChatService.cpp.o: src/server/CMakeFiles/ChatServer.dir/flags.make
 src/server/CMakeFiles/ChatServer.dir/ChatService.cpp.o: ../src/server/ChatService.cpp
 src/server/CMakeFiles/ChatServer.dir/ChatService.cpp.o: src/server/CMakeFiles/ChatServer.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/czw/czw_chat/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object src/server/CMakeFiles/ChatServer.dir/ChatService.cpp.o"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/ChatService.cpp.o -MF CMakeFiles/ChatServer.dir/ChatService.cpp.o.d -o CMakeFiles/ChatServer.dir/ChatService.cpp.o -c /root/czw/czw_chat/src/server/ChatService.cpp
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/ChatService.cpp.o -MF CMakeFiles/ChatServer.dir/ChatService.cpp.o.d -o CMakeFiles/ChatServer.dir/ChatService.cpp.o -c /root/czw/czw_chat/src/server/ChatService.cpp
 
 src/server/CMakeFiles/ChatServer.dir/ChatService.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ChatServer.dir/ChatService.cpp.i"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/ChatService.cpp > CMakeFiles/ChatServer.dir/ChatService.cpp.i
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/ChatService.cpp > CMakeFiles/ChatServer.dir/ChatService.cpp.i
 
 src/server/CMakeFiles/ChatServer.dir/ChatService.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ChatServer.dir/ChatService.cpp.s"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/ChatService.cpp -o CMakeFiles/ChatServer.dir/ChatService.cpp.s
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/ChatService.cpp -o CMakeFiles/ChatServer.dir/ChatService.cpp.s
 
 src/server/CMakeFiles/ChatServer.dir/main.cpp.o: src/server/CMakeFiles/ChatServer.dir/flags.make
 src/server/CMakeFiles/ChatServer.dir/main.cpp.o: ../src/server/main.cpp
 src/server/CMakeFiles/ChatServer.dir/main.cpp.o: src/server/CMakeFiles/ChatServer.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/czw/czw_chat/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object src/server/CMakeFiles/ChatServer.dir/main.cpp.o"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/main.cpp.o -MF CMakeFiles/ChatServer.dir/main.cpp.o.d -o CMakeFiles/ChatServer.dir/main.cpp.o -c /root/czw/czw_chat/src/server/main.cpp
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/main.cpp.o -MF CMakeFiles/ChatServer.dir/main.cpp.o.d -o CMakeFiles/ChatServer.dir/main.cpp.o -c /root/czw/czw_chat/src/server/main.cpp
 
 src/server/CMakeFiles/ChatServer.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ChatServer.dir/main.cpp.i"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/main.cpp > CMakeFiles/ChatServer.dir/main.cpp.i
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/main.cpp > CMakeFiles/ChatServer.dir/main.cpp.i
 
 src/server/CMakeFiles/ChatServer.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ChatServer.dir/main.cpp.s"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/main.cpp -o CMakeFiles/ChatServer.dir/main.cpp.s
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/main.cpp -o CMakeFiles/ChatServer.dir/main.cpp.s
 
 src/server/CMakeFiles/ChatServer.dir/db/db.cpp.o: src/server/CMakeFiles/ChatServer.dir/flags.make
 src/server/CMakeFiles/ChatServer.dir/db/db.cpp.o: ../src/server/db/db.cpp
 src/server/CMakeFiles/ChatServer.dir/db/db.cpp.o: src/server/CMakeFiles/ChatServer.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/czw/czw_chat/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object src/server/CMakeFiles/ChatServer.dir/db/db.cpp.o"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/db/db.cpp.o -MF CMakeFiles/ChatServer.dir/db/db.cpp.o.d -o CMakeFiles/ChatServer.dir/db/db.cpp.o -c /root/czw/czw_chat/src/server/db/db.cpp
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/db/db.cpp.o -MF CMakeFiles/ChatServer.dir/db/db.cpp.o.d -o CMakeFiles/ChatServer.dir/db/db.cpp.o -c /root/czw/czw_chat/src/server/db/db.cpp
 
 src/server/CMakeFiles/ChatServer.dir/db/db.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ChatServer.dir/db/db.cpp.i"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/db/db.cpp > CMakeFiles/ChatServer.dir/db/db.cpp.i
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/db/db.cpp > CMakeFiles/ChatServer.dir/db/db.cpp.i
 
 src/server/CMakeFiles/ChatServer.dir/db/db.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ChatServer.dir/db/db.cpp.s"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/db/db.cpp -o CMakeFiles/ChatServer.dir/db/db.cpp.s
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/db/db.cpp -o CMakeFiles/ChatServer.dir/db/db.cpp.s
 
 src/server/CMakeFiles/ChatServer.dir/model/FriendModel.cpp.o: src/server/CMakeFiles/ChatServer.dir/flags.make
 src/server/CMakeFiles/ChatServer.dir/model/FriendModel.cpp.o: ../src/server/model/FriendModel.cpp
 src/server/CMakeFiles/ChatServer.dir/model/FriendModel.cpp.o: src/server/CMakeFiles/ChatServer.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/czw/czw_chat/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object src/server/CMakeFiles/ChatServer.dir/model/FriendModel.cpp.o"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/model/FriendModel.cpp.o -MF CMakeFiles/ChatServer.dir/model/FriendModel.cpp.o.d -o CMakeFiles/ChatServer.dir/model/FriendModel.cpp.o -c /root/czw/czw_chat/src/server/model/FriendModel.cpp
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/model/FriendModel.cpp.o -MF CMakeFiles/ChatServer.dir/model/FriendModel.cpp.o.d -o CMakeFiles/ChatServer.dir/model/FriendModel.cpp.o -c /root/czw/czw_chat/src/server/model/FriendModel.cpp
 
 src/server/CMakeFiles/ChatServer.dir/model/FriendModel.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ChatServer.dir/model/FriendModel.cpp.i"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/model/FriendModel.cpp > CMakeFiles/ChatServer.dir/model/FriendModel.cpp.i
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/model/FriendModel.cpp > CMakeFiles/ChatServer.dir/model/FriendModel.cpp.i
 
 src/server/CMakeFiles/ChatServer.dir/model/FriendModel.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ChatServer.dir/model/FriendModel.cpp.s"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/model/FriendModel.cpp -o CMakeFiles/ChatServer.dir/model/FriendModel.cpp.s
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/model/FriendModel.cpp -o CMakeFiles/ChatServer.dir/model/FriendModel.cpp.s
 
 src/server/CMakeFiles/ChatServer.dir/model/GroupModel.cpp.o: src/server/CMakeFiles/ChatServer.dir/flags.make
 src/server/CMakeFiles/ChatServer.dir/model/GroupModel.cpp.o: ../src/server/model/GroupModel.cpp
 src/server/CMakeFiles/ChatServer.dir/model/GroupModel.cpp.o: src/server/CMakeFiles/ChatServer.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/czw/czw_chat/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object src/server/CMakeFiles/ChatServer.dir/model/GroupModel.cpp.o"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/model/GroupModel.cpp.o -MF CMakeFiles/ChatServer.dir/model/GroupModel.cpp.o.d -o CMakeFiles/ChatServer.dir/model/GroupModel.cpp.o -c /root/czw/czw_chat/src/server/model/GroupModel.cpp
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/model/GroupModel.cpp.o -MF CMakeFiles/ChatServer.dir/model/GroupModel.cpp.o.d -o CMakeFiles/ChatServer.dir/model/GroupModel.cpp.o -c /root/czw/czw_chat/src/server/model/GroupModel.cpp
 
 src/server/CMakeFiles/ChatServer.dir/model/GroupModel.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ChatServer.dir/model/GroupModel.cpp.i"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/model/GroupModel.cpp > CMakeFiles/ChatServer.dir/model/GroupModel.cpp.i
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/model/GroupModel.cpp > CMakeFiles/ChatServer.dir/model/GroupModel.cpp.i
 
 src/server/CMakeFiles/ChatServer.dir/model/GroupModel.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ChatServer.dir/model/GroupModel.cpp.s"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/model/GroupModel.cpp -o CMakeFiles/ChatServer.dir/model/GroupModel.cpp.s
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/model/GroupModel.cpp -o CMakeFiles/ChatServer.dir/model/GroupModel.cpp.s
 
 src/server/CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.o: src/server/CMakeFiles/ChatServer.dir/flags.make
 src/server/CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.o: ../src/server/model/OfflineMsgModel.cpp
 src/server/CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.o: src/server/CMakeFiles/ChatServer.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/czw/czw_chat/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object src/server/CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.o"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.o -MF CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.o.d -o CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.o -c /root/czw/czw_chat/src/server/model/OfflineMsgModel.cpp
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.o -MF CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.o.d -o CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.o -c /root/czw/czw_chat/src/server/model/OfflineMsgModel.cpp
 
 src/server/CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.i"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/model/OfflineMsgModel.cpp > CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.i
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/model/OfflineMsgModel.cpp > CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.i
 
 src/server/CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.s"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/model/OfflineMsgModel.cpp -o CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.s
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/model/OfflineMsgModel.cpp -o CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.s
 
 src/server/CMakeFiles/ChatServer.dir/model/UserModel.cpp.o: src/server/CMakeFiles/ChatServer.dir/flags.make
 src/server/CMakeFiles/ChatServer.dir/model/UserModel.cpp.o: ../src/server/model/UserModel.cpp
 src/server/CMakeFiles/ChatServer.dir/model/UserModel.cpp.o: src/server/CMakeFiles/ChatServer.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/czw/czw_chat/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object src/server/CMakeFiles/ChatServer.dir/model/UserModel.cpp.o"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/model/UserModel.cpp.o -MF CMakeFiles/ChatServer.dir/model/UserModel.cpp.o.d -o CMakeFiles/ChatServer.dir/model/UserModel.cpp.o -c /root/czw/czw_chat/src/server/model/UserModel.cpp
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/model/UserModel.cpp.o -MF CMakeFiles/ChatServer.dir/model/UserModel.cpp.o.d -o CMakeFiles/ChatServer.dir/model/UserModel.cpp.o -c /root/czw/czw_chat/src/server/model/UserModel.cpp
 
 src/server/CMakeFiles/ChatServer.dir/model/UserModel.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ChatServer.dir/model/UserModel.cpp.i"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/model/UserModel.cpp > CMakeFiles/ChatServer.dir/model/UserModel.cpp.i
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/model/UserModel.cpp > CMakeFiles/ChatServer.dir/model/UserModel.cpp.i
 
 src/server/CMakeFiles/ChatServer.dir/model/UserModel.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ChatServer.dir/model/UserModel.cpp.s"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/model/UserModel.cpp -o CMakeFiles/ChatServer.dir/model/UserModel.cpp.s
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/model/UserModel.cpp -o CMakeFiles/ChatServer.dir/model/UserModel.cpp.s
 
 src/server/CMakeFiles/ChatServer.dir/redis/redis.cpp.o: src/server/CMakeFiles/ChatServer.dir/flags.make
 src/server/CMakeFiles/ChatServer.dir/redis/redis.cpp.o: ../src/server/redis/redis.cpp
 src/server/CMakeFiles/ChatServer.dir/redis/redis.cpp.o: src/server/CMakeFiles/ChatServer.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/czw/czw_chat/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object src/server/CMakeFiles/ChatServer.dir/redis/redis.cpp.o"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/redis/redis.cpp.o -MF CMakeFiles/ChatServer.dir/redis/redis.cpp.o.d -o CMakeFiles/ChatServer.dir/redis/redis.cpp.o -c /root/czw/czw_chat/src/server/redis/redis.cpp
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/server/CMakeFiles/ChatServer.dir/redis/redis.cpp.o -MF CMakeFiles/ChatServer.dir/redis/redis.cpp.o.d -o CMakeFiles/ChatServer.dir/redis/redis.cpp.o -c /root/czw/czw_chat/src/server/redis/redis.cpp
 
 src/server/CMakeFiles/ChatServer.dir/redis/redis.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ChatServer.dir/redis/redis.cpp.i"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/redis/redis.cpp > CMakeFiles/ChatServer.dir/redis/redis.cpp.i
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/czw/czw_chat/src/server/redis/redis.cpp > CMakeFiles/ChatServer.dir/redis/redis.cpp.i
 
 src/server/CMakeFiles/ChatServer.dir/redis/redis.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ChatServer.dir/redis/redis.cpp.s"
-	cd /root/czw/czw_chat/build/src/server && /usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/redis/redis.cpp -o CMakeFiles/ChatServer.dir/redis/redis.cpp.s
+	cd /root/czw/czw_chat/build/src/server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/czw/czw_chat/src/server/redis/redis.cpp -o CMakeFiles/ChatServer.dir/redis/redis.cpp.s
 
 # Object files for target ChatServer
 ChatServer_OBJECTS = \
