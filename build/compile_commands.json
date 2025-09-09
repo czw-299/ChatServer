@@ -1,0 +1,52 @@
+[
+{
+  "directory": "/root/czw/czw_chat/build/src/server",
+  "command": "/usr/bin/g++  -I/root/czw/czw_chat/include -I/root/czw/czw_chat/include/server -I/root/czw/czw_chat/thirdparty -I/root/czw/czw_chat/include/server/db -I/root/czw/czw_chat/include/server/model -I/root/czw/czw_chat/include/server/redis -g -g -o CMakeFiles/ChatServer.dir/ChatServer.cpp.o -c /root/czw/czw_chat/src/server/ChatServer.cpp",
+  "file": "/root/czw/czw_chat/src/server/ChatServer.cpp"
+},
+{
+  "directory": "/root/czw/czw_chat/build/src/server",
+  "command": "/usr/bin/g++  -I/root/czw/czw_chat/include -I/root/czw/czw_chat/include/server -I/root/czw/czw_chat/thirdparty -I/root/czw/czw_chat/include/server/db -I/root/czw/czw_chat/include/server/model -I/root/czw/czw_chat/include/server/redis -g -g -o CMakeFiles/ChatServer.dir/ChatService.cpp.o -c /root/czw/czw_chat/src/server/ChatService.cpp",
+  "file": "/root/czw/czw_chat/src/server/ChatService.cpp"
+},
+{
+  "directory": "/root/czw/czw_chat/build/src/server",
+  "command": "/usr/bin/g++  -I/root/czw/czw_chat/include -I/root/czw/czw_chat/include/server -I/root/czw/czw_chat/thirdparty -I/root/czw/czw_chat/include/server/db -I/root/czw/czw_chat/include/server/model -I/root/czw/czw_chat/include/server/redis -g -g -o CMakeFiles/ChatServer.dir/main.cpp.o -c /root/czw/czw_chat/src/server/main.cpp",
+  "file": "/root/czw/czw_chat/src/server/main.cpp"
+},
+{
+  "directory": "/root/czw/czw_chat/build/src/server",
+  "command": "/usr/bin/g++  -I/root/czw/czw_chat/include -I/root/czw/czw_chat/include/server -I/root/czw/czw_chat/thirdparty -I/root/czw/czw_chat/include/server/db -I/root/czw/czw_chat/include/server/model -I/root/czw/czw_chat/include/server/redis -g -g -o CMakeFiles/ChatServer.dir/db/db.cpp.o -c /root/czw/czw_chat/src/server/db/db.cpp",
+  "file": "/root/czw/czw_chat/src/server/db/db.cpp"
+},
+{
+  "directory": "/root/czw/czw_chat/build/src/server",
+  "command": "/usr/bin/g++  -I/root/czw/czw_chat/include -I/root/czw/czw_chat/include/server -I/root/czw/czw_chat/thirdparty -I/root/czw/czw_chat/include/server/db -I/root/czw/czw_chat/include/server/model -I/root/czw/czw_chat/include/server/redis -g -g -o CMakeFiles/ChatServer.dir/model/FriendModel.cpp.o -c /root/czw/czw_chat/src/server/model/FriendModel.cpp",
+  "file": "/root/czw/czw_chat/src/server/model/FriendModel.cpp"
+},
+{
+  "directory": "/root/czw/czw_chat/build/src/server",
+  "command": "/usr/bin/g++  -I/root/czw/czw_chat/include -I/root/czw/czw_chat/include/server -I/root/czw/czw_chat/thirdparty -I/root/czw/czw_chat/include/server/db -I/root/czw/czw_chat/include/server/model -I/root/czw/czw_chat/include/server/redis -g -g -o CMakeFiles/ChatServer.dir/model/GroupModel.cpp.o -c /root/czw/czw_chat/src/server/model/GroupModel.cpp",
+  "file": "/root/czw/czw_chat/src/server/model/GroupModel.cpp"
+},
+{
+  "directory": "/root/czw/czw_chat/build/src/server",
+  "command": "/usr/bin/g++  -I/root/czw/czw_chat/include -I/root/czw/czw_chat/include/server -I/root/czw/czw_chat/thirdparty -I/root/czw/czw_chat/include/server/db -I/root/czw/czw_chat/include/server/model -I/root/czw/czw_chat/include/server/redis -g -g -o CMakeFiles/ChatServer.dir/model/OfflineMsgModel.cpp.o -c /root/czw/czw_chat/src/server/model/OfflineMsgModel.cpp",
+  "file": "/root/czw/czw_chat/src/server/model/OfflineMsgModel.cpp"
+},
+{
+  "directory": "/root/czw/czw_chat/build/src/server",
+  "command": "/usr/bin/g++  -I/root/czw/czw_chat/include -I/root/czw/czw_chat/include/server -I/root/czw/czw_chat/thirdparty -I/root/czw/czw_chat/include/server/db -I/root/czw/czw_chat/include/server/model -I/root/czw/czw_chat/include/server/redis -g -g -o CMakeFiles/ChatServer.dir/model/UserModel.cpp.o -c /root/czw/czw_chat/src/server/model/UserModel.cpp",
+  "file": "/root/czw/czw_chat/src/server/model/UserModel.cpp"
+},
+{
+  "directory": "/root/czw/czw_chat/build/src/server",
+  "command": "/usr/bin/g++  -I/root/czw/czw_chat/include -I/root/czw/czw_chat/include/server -I/root/czw/czw_chat/thirdparty -I/root/czw/czw_chat/include/server/db -I/root/czw/czw_chat/include/server/model -I/root/czw/czw_chat/include/server/redis -g -g -o CMakeFiles/ChatServer.dir/redis/redis.cpp.o -c /root/czw/czw_chat/src/server/redis/redis.cpp",
+  "file": "/root/czw/czw_chat/src/server/redis/redis.cpp"
+},
+{
+  "directory": "/root/czw/czw_chat/build/src/client",
+  "command": "/usr/bin/g++  -I/root/czw/czw_chat/include -I/root/czw/czw_chat/include/server -I/root/czw/czw_chat/thirdparty -I/root/czw/czw_chat/include/server/db -I/root/czw/czw_chat/include/server/model -I/root/czw/czw_chat/include/server/redis -g -g -o CMakeFiles/ChatClient.dir/main.cpp.o -c /root/czw/czw_chat/src/client/main.cpp",
+  "file": "/root/czw/czw_chat/src/client/main.cpp"
+}
+]
